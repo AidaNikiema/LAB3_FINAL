@@ -1,0 +1,107 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 112 176)
+	(text "Lab2" (rect 5 0 34 13)(font "DejaVu Sans Condensed" (font_size 8)))
+	(text "inst" (rect 8 145 25 156)(font "DejaVu Sans Condensed" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "D0" (rect 0 0 16 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "D0" (rect 21 27 37 40)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "D1" (rect 0 0 16 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "D1" (rect 21 43 37 56)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "D2" (rect 0 0 16 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "D2" (rect 21 59 37 72)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 0 64)(pt 16 64))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "D3" (rect 0 0 16 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "D3" (rect 21 75 37 88)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 0 80)(pt 16 80))
+	)
+	(port
+		(pt 96 32)
+		(output)
+		(text "seg3" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg3" (rect 47 27 75 40)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 32)(pt 80 32))
+	)
+	(port
+		(pt 96 48)
+		(output)
+		(text "seg1" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg1" (rect 47 43 75 56)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 48)(pt 80 48))
+	)
+	(port
+		(pt 96 64)
+		(output)
+		(text "seg0" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg0" (rect 47 59 75 72)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 64)(pt 80 64))
+	)
+	(port
+		(pt 96 80)
+		(output)
+		(text "seg2" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg2" (rect 47 75 75 88)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 80)(pt 80 80))
+	)
+	(port
+		(pt 96 96)
+		(output)
+		(text "seg4" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg4" (rect 47 91 75 104)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 96)(pt 80 96))
+	)
+	(port
+		(pt 96 112)
+		(output)
+		(text "seg5" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg5" (rect 47 107 75 120)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 112)(pt 80 112))
+	)
+	(port
+		(pt 96 128)
+		(output)
+		(text "seg6" (rect 0 0 28 13)(font "DejaVu Sans Condensed" (font_size 8)))
+		(text "seg6" (rect 47 123 75 136)(font "DejaVu Sans Condensed" (font_size 8)))
+		(line (pt 96 128)(pt 80 128))
+	)
+	(drawing
+		(rectangle (rect 16 16 80 144))
+	)
+)
